@@ -6,6 +6,7 @@
 
 I'm an **AI Engineer** based in Spain, building production-ready AI applications and teaching professionals how to work with modern AI — from prompt engineering to autonomous multi-agent systems.
 
+[![Website](https://img.shields.io/badge/javicarreira.com-6366F1?style=flat-square&logo=googlechrome&logoColor=white)](https://javicarreira.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/javier-carreira-c)
 ## Stack
 
